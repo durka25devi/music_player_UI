@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music Player UI</title>
+
+<style>
+/* Global */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #876a9b, #816594);
+    font-family: Arial, sans-serif;
+}
+
+/* Player */
+.player {
+    background: #ffffff;
+    width: 280px;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Album Art */
+.album {
+    width: 200px;
+    height: 200px;
+    background: #d6d6d6;
+    border-radius: 10px;
+    margin: auto;
+    margin-bottom: 15px;
+}
+
+/* Song Info */
+h2 {
+    font-size: 18px;
+    margin: 5px 0;
+    color: #5c1e96;
+}
+
+p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Progress Bar */
+.progress {
+    height: 6px;
+    background: #e0e0e0;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    
+}
+
+.progress span {
+    display: block;
+    height: 100%;
+    width: 50%;
+    background: #5c1e96;
+
+}
+
+/* Controls */
+.controls {
+    display: flex;
+    justify-content: space-around;
+}
+
+button {
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: #f2f2f2;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effects */
+button:hover {
+    background: #5c1e96;
+    color: white;
+    transform: scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="player">
+    <div class="album"></div>
+
+    <h2>Song Title</h2>
+    <p>Artist Name</p>
+
+    <div class="progress">
+        <span></span>
+    </div>
+
+    <div class="controls">
+        <button>⏮</button>
+        <button>▶</button>
+        <button>⏭</button>
+    </div>
+</div>
+
+</body>
+</html>
